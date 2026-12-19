@@ -28,7 +28,8 @@ The proposed solution involves creating a custom, localized **Internal Developer
 
 
 ## Architecture of IDP
-![[idp-architecture.png]]
+![[idp-architecture.png|900]]  
+![](/asset/image/idp/idp-architecture.png)
 
 ## How the IDP works?  
 **TO DO**
